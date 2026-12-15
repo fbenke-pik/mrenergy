@@ -11,9 +11,8 @@ convertIEA_WorldEnergyOutlook <- function(x) { # nolint
     return(x[!remove, , ])
   }
 
-  mappingFull <- toolGetMapping("regionmapping_IEAWorldEnergyOutlook.csv",
-    type = "regional", where = "mrremind"
-  )
+  mappingFull <- toolGetMapping("regionmappingIeaWorldEnergyOutlook.csv",
+    type = "regional", where = "mrenergy")
 
   pe <- calcOutput("PE", aggregate = FALSE)
 
